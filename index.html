@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abbey’s Ijaw Flame Kitchen</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #FAF3E0;
+      color: #2C2C2C;
+    }
+
+    .hero-overlay {
+      background: linear-gradient(rgba(62,39,35,0.7), rgba(211,84,0,0.6));
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      transition: 0.3s ease;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="relative h-[90vh] flex items-center justify-center text-white">
+  <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1600" class="absolute w-full h-full object-cover" />
+  <div class="absolute inset-0 hero-overlay"></div>
+
+  <div class="relative text-center max-w-3xl px-6">
+    <h1 class="text-5xl md:text-6xl font-bold mb-6">Experience the Taste of Authentic Ijaw Flavors</h1>
+    <p class="text-lg mb-8 text-white/90">
+      Abbey’s Ijaw Flame Kitchen brings together rich local flavors, freshly prepared meals, and a warm dining experience designed to make every visit memorable.
+    </p>
+
+    <div class="flex gap-4 justify-center">
+      <a href="#menu" class="bg-[#D35400] px-6 py-3 rounded-xl font-medium">View Menu</a>
+      <a href="#reserve" class="bg-[#F4B400] text-black px-6 py-3 rounded-xl font-medium">Reserve a Table</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-[#3E2723] mb-6 text-center">About Abbey’s Ijaw Flame Kitchen</h2>
+  <p class="text-center text-lg leading-relaxed">
+    Abbey’s Ijaw Flame Kitchen is a modern local restaurant focused on delivering authentic Ijaw-inspired cuisine with fresh ingredients, rich flavors, and exceptional dining experiences. Our restaurant combines traditional recipes with modern presentation to create meals that are both satisfying and memorable. From seafood delicacies to grilled specialties and local favorites, every dish is prepared with care and attention to quality.
+  </p>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="py-20 px-6 bg-white">
+  <div class="text-center mb-12">
+    <h2 class="text-3xl font-bold text-[#3E2723]">Our Signature Dishes</h2>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl shadow card">
+      <img src="https://images.unsplash.com/photo-1604908177522-040f2f2f3b1e" class="rounded-xl mb-4" />
+      <h3 class="font-bold text-[#D35400]">Grilled Catfish Pepper Soup</h3>
+      <p class="text-sm mt-2">Freshly prepared catfish served with rich spices and local herbs.</p>
+    </div>
+
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl shadow card">
+      <img src="https://images.unsplash.com/photo-1559847844-5315695dadae" class="rounded-xl mb-4" />
+      <h3 class="font-bold text-[#D35400]">Flame Grilled Seafood Platter</h3>
+      <p class="text-sm mt-2">A delicious combination of grilled seafood served with signature sauces.</p>
+    </div>
+
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl shadow card">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" class="rounded-xl mb-4" />
+      <h3 class="font-bold text-[#D35400]">Native Jollof Rice Special</h3>
+      <p class="text-sm mt-2">Smoky jollof rice served with grilled chicken or fish.</p>
+    </div>
+
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl shadow card">
+      <img src="https://images.unsplash.com/photo-1605478371310-a9f1d7b1f4c8" class="rounded-xl mb-4" />
+      <h3 class="font-bold text-[#D35400]">Spicy Prawn Delight</h3>
+      <p class="text-sm mt-2">Seasoned prawns prepared with flavorful local spices.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DINING EXPERIENCE -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-10">A Warm & Memorable Dining Experience</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba" class="rounded-2xl" />
+    <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee" class="rounded-2xl" />
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0" class="rounded-2xl" />
+  </div>
+
+  <p class="text-center mt-8 text-lg">
+    Enjoy delicious meals in a warm and welcoming setting inspired by local hospitality and modern restaurant comfort.
+  </p>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-20 px-6 bg-white">
+  <h2 class="text-3xl font-bold text-center mb-12">Why Guests Love Abbey’s Ijaw Flame Kitchen</h2>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl">Fresh Ingredients</div>
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl">Authentic Local Flavors</div>
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl">Cozy Dining Atmosphere</div>
+    <div class="bg-[#FAF3E0] p-6 rounded-2xl">Quality Customer Service</div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="py-20 px-6">
+  <h2 class="text-3xl font-bold text-center mb-12">Food Gallery</h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-7xl mx-auto">
+    <img class="rounded-2xl hover:scale-105 transition" src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" />
+    <img class="rounded-2xl hover:scale-105 transition" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" />
+    <img class="rounded-2xl hover:scale-105 transition" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" />
+    <img class="rounded-2xl hover:scale-105 transition" src="https://images.unsplash.com/photo-1551218808-94e220e084d2" />
+    <img class="rounded-2xl hover:scale-105 transition" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" />
+    <img class="rounded-2xl hover:scale-105 transition" src="https://images.unsplash.com/photo-1604908177223-85b8a0c1f5d1" />
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reserve" class="py-20 px-6 bg-[#FAF3E0]">
+  <h2 class="text-3xl font-bold text-center mb-10">Reserve Your Table</h2>
+
+  <form class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow">
+    <input class="w-full mb-4 p-3 border rounded" placeholder="Name" />
+    <input class="w-full mb-4 p-3 border rounded" placeholder="Email" />
+    <input class="w-full mb-4 p-3 border rounded" placeholder="Phone" />
+    <input class="w-full mb-4 p-3 border rounded" type="date" />
+    <textarea class="w-full mb-4 p-3 border rounded" placeholder="Message"></textarea>
+    <button class="w-full bg-[#D35400] text-white py-3 rounded-xl">Book Table</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section class="py-20 px-6 text-center">
+  <h2 class="text-3xl font-bold mb-4">Visit Abbey’s Ijaw Flame Kitchen</h2>
+  <p>📍 Delta, Nigeria</p>
+  <p>📧 reservations@abbeysflamekitchen.com</p>
+  <p>📞 +234 XXX XXX XXXX</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#3E2723] text-white py-10 text-center">
+  <h3 class="text-xl font-bold">Abbey’s Ijaw Flame Kitchen</h3>
+  <p class="text-sm mt-2">Authentic Flavors • Fresh Ingredients • Memorable Dining Experience</p>
+  <p class="mt-4 text-xs">© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
